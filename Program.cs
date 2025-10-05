@@ -13,6 +13,9 @@ namespace Фигуры
 
             double perimeter = 2 * (length + width);
             Console.WriteLine($"Периметр прямоугольника: {perimeter:F2}");
+            
+            double rectangleArea = length * width;
+            Console.WriteLine($"Площадь прямоугольника: {rectangleArea:F2}");
         }
     }
 }
