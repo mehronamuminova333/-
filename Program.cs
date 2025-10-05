@@ -6,11 +6,13 @@ namespace Фигуры
     {
         static void Main(string[] args)
         {
-            Console.Write("Введите радиус: ");
-            double radius = Convert.ToDouble(Console.ReadLine());
+            Console.Write("Введите длину прямоугольника: ");
+            double length = Convert.ToDouble(Console.ReadLine());
+            Console.Write("Введите ширину прямоугольника: ");
+            double width = Convert.ToDouble(Console.ReadLine());
 
-            double circumference = 2 * Math.PI * radius;
-            Console.WriteLine($"Длина окружности: {circumference:F2}");
+            double perimeter = 2 * (length + width);
+            Console.WriteLine($"Периметр прямоугольника: {perimeter:F2}");
         }
     }
 }
